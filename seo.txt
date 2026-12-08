@@ -1,6 +1,6 @@
 {
-  "title": "Dashboard ‹ MirrorCharts — WordPress",
-  "description": "MirrorCharts administration portal powered by WordPress 6.7.1.",
+  "title": "Log In ‹ MirrorCharts — WordPress",
+  "description": "MirrorCharts site management and administration powered by WordPress.",
   "tags": [
     "WordPress",
     "wp-admin",
@@ -12,7 +12,7 @@
   "structuredData": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Dashboard ‹ MirrorCharts — WordPress",
+    "name": "Log In ‹ MirrorCharts — WordPress",
     "url": "https://chartsadmin.getmach.cloud"
   }
 }

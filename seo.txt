@@ -1,18 +1,18 @@
 {
-  "title": "MirrorCharts Admin Console",
-  "description": "Operations and portfolio management console for MirrorCharts.",
+  "title": "Dashboard ‹ MirrorCharts — WordPress",
+  "description": "MirrorCharts administration portal powered by WordPress 6.7.1.",
   "tags": [
-    "MirrorCharts",
-    "Admin",
-    "Operations"
+    "WordPress",
+    "wp-admin",
+    "Dashboard"
   ],
-  "author": "MirrorCharts",
+  "author": "WordPress",
   "robots": "noindex,nofollow",
   "canonical": "/",
   "structuredData": {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "MirrorCharts Admin Console",
+    "@type": "WebPage",
+    "name": "Dashboard ‹ MirrorCharts — WordPress",
     "url": "https://chartsadmin.getmach.cloud"
   }
 }

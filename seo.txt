@@ -1,0 +1,18 @@
+{
+  "title": "MirrorCharts Admin Console",
+  "description": "Operations and Firebase Realtime Database management console for MirrorCharts.",
+  "tags": [
+    "MirrorCharts",
+    "Admin",
+    "Operations"
+  ],
+  "author": "MirrorCharts",
+  "robots": "noindex,nofollow",
+  "canonical": "/",
+  "structuredData": {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "MirrorCharts Admin Console",
+    "url": "https://chartsadmin.getmach.cloud"
+  }
+}

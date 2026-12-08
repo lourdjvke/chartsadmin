@@ -1,6 +1,6 @@
 {
   "title": "MirrorCharts Admin Console",
-  "description": "Operations and Firebase Realtime Database management console for MirrorCharts.",
+  "description": "Operations and portfolio management console for MirrorCharts.",
   "tags": [
     "MirrorCharts",
     "Admin",
